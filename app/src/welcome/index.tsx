@@ -228,6 +228,12 @@ const items: Item[] = [
     description: 'Should behave correctly when disabling form or fields',
     slugs: ['/disabled'],
   },
+  {
+    title: 'Checkout',
+    description:
+      'Settlement page with durable duplicate-submit protection (double click, cross-tab, reload, failure retry)',
+    slugs: ['/checkout'],
+  },
 ];
 
 const Component: React.FC = () => {

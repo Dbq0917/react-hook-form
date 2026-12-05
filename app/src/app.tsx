@@ -43,6 +43,7 @@ import FormComponent from './form';
 import DisabledFields from './disabledFields';
 import ResetKeepDirty from './resetKeepDirty';
 import ChangeInputType from './changeInputType';
+import CheckoutPage from './checkout/CheckoutPage';
 
 const DevTool = React.lazy(() => import('./devtool'));
 
@@ -125,6 +126,7 @@ const App = () => {
         <Route path="/form" element={<FormComponent />} />
         <Route path="/disabled" element={<DisabledFields />} />
         <Route path="/changeInputType" element={<ChangeInputType />} />
+        <Route path="/checkout" element={<CheckoutPage />} />
         <Route
           path="/devtool"
           element={
