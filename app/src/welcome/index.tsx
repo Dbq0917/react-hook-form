@@ -10,6 +10,12 @@ type Item = {
 
 const items: Item[] = [
   {
+    title: 'Reimbursement 报销单',
+    description:
+      '草稿 24h 存活与重开恢复、断网自动重试（有上限）、配额耗尽降级、送审通过才删草稿',
+    slugs: ['/reimbursement'],
+  },
+  {
     title: 'AutoUnregister',
     description: 'Should keep all inputs data when inputs get unmounted',
     slugs: ['/autoUnregister'],
