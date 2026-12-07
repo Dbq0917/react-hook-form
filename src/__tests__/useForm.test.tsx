@@ -2280,6 +2280,15 @@ describe('useForm', () => {
       jest.advanceTimersByTime(1500);
     });
 
+    // The first validation has settled, but the run started by the second
+    // change is still pending and owns the field's validating state.
+    expect(formState.validatingFields).toStrictEqual({ lastName: true });
+    expect(getFieldState('lastName').isValidating).toBe(true);
+
+    await act(async () => {
+      jest.advanceTimersByTime(1500);
+    });
+
     expect(formState.validatingFields).toStrictEqual({});
     expect(getFieldState('lastName').isValidating).toBe(false);
   });
